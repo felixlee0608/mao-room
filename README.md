@@ -55,7 +55,7 @@ python3 -m http.server 8127
 ## 素材与致谢
 
 - 参考站：`pet-the-cat`（https://pet-the-cat.pages.dev/），手部素材来自该站的开放页面，版权归原作者 @zubububu 所有，仅用于本 Demo。
-- 猫视频、房间照片：Pexels（免费可商用），具体来源见项目根目录的完整 QA / 素材记录。
+- 猫视频、房间照片：Pexels（免费可商用），具体来源见下方 `CREDITS.md`。
 - 猫叫、呼噜声：来自公开音频素材，通过 Web Audio 解码播放。
 - 本项目与上述站点、素材作者无隶属关系；如需商用，请自行核对各素材的最新许可。
 
