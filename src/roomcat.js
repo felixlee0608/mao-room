@@ -104,7 +104,7 @@
           id: 'persian', name: '波斯', breed: '波斯猫', walk: true, baseFacesRight: true,
           defaultState: 'idle', poses: ['idle'], poseNames: { idle: '待着' },
           hint: '点点地板，波斯会跑过去 · 跨过茶几会跳',
-          photo: 'assets/breed-persian.png', video: 'assets/breed-pers-walk.webm', videoPoster: 'assets/breed-pers-walk.png', seed: 4.2,
+          photo: 'assets/breed-pers-walk.png', video: 'assets/breed-pers-walk.webm', videoPoster: 'assets/breed-pers-walk.png', seed: 4.2,
           poses: ['idle', 'photo'], poseNames: { idle: '走/站', photo: '趴着' },
           mood: '波斯在打盹，扁扁的脸埋在毛里'
         },
@@ -191,7 +191,7 @@
       this.handImg = this.handOpenImg;
       const breedFiles = {
         blue: 'brit', siam: 'siam', maine: 'maine',
-        persian: 'persian', sphynx: 'sphynx', bengal: 'bengal'
+        persian: 'pers-walk', sphynx: 'sphynx', bengal: 'bengal'
       };
       for (const id of this.breedIds) {
         const img = await loadImage(`assets/breed-${breedFiles[id]}.png`).catch(() => null);
